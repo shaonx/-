@@ -1,0 +1,7 @@
+{
+  "name": "Azure Bamboo Cloud-Sword Array Controller",
+  "description": "A high-fidelity 3D experience using gesture control to manipulate Han Li's legendary Great Geng Sword Array. Master the Azure Bamboo Cloud-Swords with your hands.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
